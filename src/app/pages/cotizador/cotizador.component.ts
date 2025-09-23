@@ -1,5 +1,5 @@
-import { Component, inject, OnInit } from '@angular/core';
-import { FormArray, FormBuilder, FormControl, FormGroup, NonNullableFormBuilder, Validators } from '@angular/forms';
+import { Component, inject } from '@angular/core';
+import { FormArray, FormControl, FormGroup, NonNullableFormBuilder, Validators } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { ReactiveFormsModule } from '@angular/forms';
 
@@ -86,7 +86,7 @@ export class CotizadorComponent{
   }
   
   add(){
-    console.log('CLICK DETECTADO');
+    console.log('HAY CLICK!!!!');
     this.productosArray.push(this.createProductForm());
     console.log('NUEVO LARGO:', this.productosArray.length);
   }
